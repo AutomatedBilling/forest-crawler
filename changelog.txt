@@ -1,0 +1,35 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.0.4
+Date: 15. 12. 2026
+  Changes:
+    - Legs use every other hip (1, 3, 6, 8) so no two sockets are adjacent.
+---------------------------------------------------------------------------------------------------
+Version: 0.0.3
+Date: 15. 12. 2026
+  Changes:
+    - Legs use the four side hips instead of the four corners.
+---------------------------------------------------------------------------------------------------
+Version: 0.0.2
+Date: 14. 12. 2026
+  Changes:
+    - Saw blade recipe is in the military crafting tab and takes 1 second.
+    - Body scale is 0.84 and leg scale is 0.45: a larger torso and shorter legs than 0.0.1.
+    - /forest-crawler reports speed, size, and fuel use. /forest-crawler consumption changes fuel use while driving.
+  Info:
+    - Leg speed and body size are part of the prototype, so the console can read them and cannot change them until the mod is reloaded.
+---------------------------------------------------------------------------------------------------
+Version: 0.0.1
+Date: 13. 12. 2026
+  Major Features:
+    - Forest crawler: a small wood-burning walker that harvests trees while it is moving.
+    - Saw blade intermediate. Both recipes unlock from red and green science, beside grenades, with no steel requirement.
+  Changes:
+    - Fuel slot holds one full stack of wood (100).
+    - Movement draws 1.2MW, 20% more than the first test. Leg speed is 20% lower.
+    - Tree harvest radius is 4 tiles (twice the previous diameter).
+    - Driving sound is the stone furnace burn. Spidertron voice, and its start and stop beeps, are gone. Leg footsteps remain.
+    - Cutting plays the car engine at its maximum rev instead of the mining drill.
+  Info:
+    - Four corner legs. The stock torso still shows eight hip sockets, and the wreck is still the spidertron wreck.
+    - No guns, equipment grid, or spidertron remote. Fuel slot accepts wood only.
+---------------------------------------------------------------------------------------------------

@@ -1,0 +1,51 @@
+Author's play test notes (1):
+Confirmed mod is installed via mod portal
+Mod version is 0.1.0. Doesn't matter before we publish, but it should start at 0.0.1
+Some other mods installed but they shouldn't interact with forest walker.
+Seems like maxing out the fuel slot at 20 wood is not good given how fast we plan on chewing through wood. Raise to 200 (wood stack size)
+
+I spawned a crawler and confirmed it walks around. Size looks good, color looks good. Running into trees works as expected, harvesting works
+
+This is lit fam, great mod so far. Some changes I'd like to test out:
+- increase fuel consumption by 20%
+- increase fuel stack size to 200 (the wood stack size)
+- reduce speed by 20%
+- increase the "hitbox" for when trees are chopped down by let's do 100%, just double that diameter
+- remove default spidertron "beep-boops", spiertron walking sound is still good
+- we should replace the "beep-boops" with something. Maybe some kind of burning sound because we're burning wood? See if you can find something in the game that works here
+- as for sound, rather than the miner soundtrack, could you pull the Factorio cars max engine rev sound?
+
+I want this to be a slow tool that is best used for clearing your early-game forest for your base (+maybe also getting some wood?)
+
+Great so far
+
+Author's play test notes (2):
+I tested for slightly longer this time, more thoroughly. I unlocked the technology to craft the saw blades rather than just instantly spawning in a forest crawler.
+This is looking really good. Saw blade icon stands in fairly naturally.
+
+Some things I've decided now look out of place:
+- The saw blade is intended to be a type of ammo later on, so place the crafting recipe under the military tab.
+- Increase saw blade crafting time to 1 second
+- I'd like to comment more on the vehicle itself, functionally everything works perfectly fine, but I think the "feel" of it could be improved:
+    - As I understand it, the legs attach to joints on the main body, but which joints did you pick? I have a feeling we should move which joints are attached if possible.
+    - Is it possible to change the body size without changing the leg size? More specifically, I want a larger main body with shorter, stubbier legs. +40%/-25% if possible.
+    - "burning" sound we added earlier is not really audible, but maybe that's okay.
+    - "chopping"/"cutting down trees" sound that the forest crawler makes stand out as needing work. This should be an early fix after 0.1, if not earlier.
+    - I feel like I'm asking you to tweak values by small amounts each time I play. Introduce some getters and setters I can run from the in-game console to get/set various values (speed, size, fuel consumption rate) inside of the game. Add these commands to the readme. Let me know if you want a more specific list.
+    - Also add the following commands to the readme, they've been very helpful so far:
+
+Spawn a fueled Forest Crawler and get in:
+/c local p = game.player
+local v = p.surface.create_entity{name="forest-crawler", position={p.position.x + 5, p.position.y}, force=p.force, raise_built=true}
+v.get_fuel_inventory().insert{name="wood", count=20}
+v.set_driver(p)
+
+Unlock all direct and pre-requisite forest crawler technologies:
+/c local p = game.player
+local f = p.force
+for _, name in ipairs({"automation-science-pack", "logistic-science-pack", "electronics", "forest-crawler"}) do
+  f.technologies[name].researched = true
+end
+p.insert{name="iron-plate", count=200}
+p.insert{name="copper-plate", count=200}
+p.insert{name="electronic-circuit", count=40}

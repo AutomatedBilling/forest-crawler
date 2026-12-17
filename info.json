@@ -1,0 +1,11 @@
+{
+  "name": "forest-crawler",
+  "version": "0.0.4",
+  "title": "Forest Crawler",
+  "author": "bill5125",
+  "factorio_version": "2.1",
+  "description": "An early wood-burning walker that harvests trees it walks into. Smaller, slower, and cheaper than a spidertron.",
+  "dependencies": [
+    "base >= 2.1"
+  ]
+}
